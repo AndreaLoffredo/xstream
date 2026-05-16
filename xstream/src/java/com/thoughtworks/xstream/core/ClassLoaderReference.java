@@ -38,7 +38,7 @@ public final class ClassLoaderReference {
     }
 
     private Object readResolve() {
-        this.reference = new CompositeClassLoader();
+        this.reference = Thread.currentThread().getContextClassLoader();
         return this;
     }
 }

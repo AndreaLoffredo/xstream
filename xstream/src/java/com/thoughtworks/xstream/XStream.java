@@ -400,7 +400,9 @@ public class XStream {
      *             instead
      */
     public XStream(ReflectionProvider reflectionProvider, Mapper mapper, HierarchicalStreamDriver driver) {
-        this(reflectionProvider, driver, new CompositeClassLoader(), mapper);
+        this(reflectionProvider, driver, new ClassLoaderReference(
+                Thread.currentThread().getContextClassLoader()), mapper);
+
     }
 
     /**

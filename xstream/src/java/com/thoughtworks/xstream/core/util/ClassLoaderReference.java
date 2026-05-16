@@ -67,7 +67,7 @@ public class ClassLoaderReference extends ClassLoader {
     static class Replacement {
         
         private Object readResolve() {
-            return new ClassLoaderReference(new CompositeClassLoader());
+            return new ClassLoaderReference(Thread.currentThread().getContextClassLoader());
         }
         
     };
