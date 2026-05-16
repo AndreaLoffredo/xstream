@@ -14,7 +14,7 @@
   <groupId>com.thoughtworks.xstream</groupId>
   <artifactId>xstream-parent</artifactId>
   <packaging>pom</packaging>
-  <version>1.4.13</version>
+  <version>1.4.13.1</version>
   <name>XStream Parent</name>
   <url>http://x-stream.github.io</url>
   <description>
@@ -42,10 +42,10 @@
         <jdk>[12,)</jdk>
       </activation>
       <properties>
-        <version.java.5>1.7</version.java.5>
-        <version.java.6>1.7</version.java.6>
-        <version.java.source>1.7</version.java.source>
-        <version.java.target>1.7</version.java.target>
+        <version.java.5>1.8</version.java.5>
+        <version.java.6>1.8</version.java.6>
+        <version.java.source>1.8</version.java.source>
+        <version.java.target>1.8</version.java.target>
       </properties>
     </profile>
     <profile>
